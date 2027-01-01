@@ -9,6 +9,7 @@ export default function BlurredImage({
   startingColor = "#DCD9F2",
   parentWidth = "w-full",
   priority = false,
+  sizes,
 }) {
   const [isLoaded, setIsLoaded] = useState(false);
   return (
@@ -24,6 +25,7 @@ export default function BlurredImage({
         width={width}
         height={height}
         priority={priority}
+        sizes={sizes}
         // className={`transition-all duration-700 ${
         //   isLoaded ? "opacity-100 blur-0" : "opacity-0"
         // }`}

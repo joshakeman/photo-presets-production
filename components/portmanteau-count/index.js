@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Portmanteau from "../../public/images/assets/portmanteau.webp";
 
-export default function PortmanteauCount({ count, priority = false, className = "" }) {
+export default function PortmanteauCount({ count, priority = false, sizes, className = "" }) {
   return (
     <span className={`relative block ${className}`}>
       <Image
@@ -9,6 +9,7 @@ export default function PortmanteauCount({ count, priority = false, className = 
         alt=""
         className="h-auto w-full"
         priority={priority}
+        sizes={sizes}
       />
       <svg
         className="pointer-events-none absolute inset-0 h-full w-full"

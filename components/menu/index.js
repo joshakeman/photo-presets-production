@@ -57,7 +57,7 @@ export default function Menu() {
           aria-controls="main-menu-overlay"
           onClick={() => setIsOpen(true)}
         >
-          <Image className="h-auto w-full" src={MenuButton} alt="" priority />
+          <Image className="h-auto w-full" src={MenuButton} alt="" sizes="(min-width: 1120px) 224px, 20vw" />
         </button>
 
         <Link href="/cart" className="relative w-[15%] max-w-44" aria-label={`View portmanteau${cartReady && cart.length ? `, ${cart.length} item${cart.length === 1 ? "" : "s"}` : ""}`}>
@@ -67,7 +67,7 @@ export default function Menu() {
             animate={{ scale: 1 }}
             className="block"
           >
-            <PortmanteauCount count={cartReady ? cart.length : 0} priority />
+            <PortmanteauCount count={cartReady ? cart.length : 0} sizes="(min-width: 1173px) 176px, 15vw" />
           </motion.span>
         </Link>
       </nav>
@@ -87,7 +87,7 @@ export default function Menu() {
           >
           <header className="sticky top-0 z-10 flex min-h-24 items-center justify-between bg-accent px-4 py-2 sm:min-h-32 sm:px-8">
             <Link href="/" onClick={() => setIsOpen(false)} aria-label="Photo Presets home">
-              <Image src={Logo} alt="" className="h-auto w-20 sm:w-32" priority />
+              <Image src={Logo} alt="" className="h-auto w-20 sm:w-32" sizes="128px" />
             </Link>
 
             <Link
@@ -104,7 +104,7 @@ export default function Menu() {
               className="group relative w-16 sm:w-24"
               aria-label="Close main menu"
             >
-              <Image src={Search} alt="" className="h-20 w-full object-contain sm:h-28" />
+              <Image src={Search} alt="" className="h-20 w-full object-contain sm:h-28" sizes="96px" />
               <span className="absolute inset-0 flex items-center justify-center text-4xl font-light text-black opacity-0 transition-opacity group-hover:opacity-100">
                 ×
               </span>
@@ -123,6 +123,7 @@ export default function Menu() {
                   <Image
                     src={item.image}
                     alt=""
+                    sizes="144px"
                     className="max-h-full w-auto object-contain transition-transform group-hover:scale-105"
                   />
                 </span>
