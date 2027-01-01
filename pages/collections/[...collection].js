@@ -33,19 +33,23 @@ export default function CollectionPage({ productId, product }) {
         <main className="mx-auto mt-20 w-full pb-16 sm:mt-24">
           <header className="mx-auto flex w-full max-w-3xl flex-col items-center px-2 text-center sm:px-6">
             <div className="flex w-full items-center justify-center gap-2 sm:gap-5">
-              <Image src={StarSea} alt="" className="h-auto w-[22%] max-w-40" priority />
+              <Image src={StarSea} alt="" className="h-auto w-[22%] max-w-40" sizes="(min-width: 728px) 160px, 22vw" />
               {product.buttonImage ? (
-                <img
+                <Image
                   src={product.buttonImage}
                   alt={`${product.title} emblem`}
+                  width={1600}
+                  height={1236}
+                  sizes="(min-width: 674px) 256px, 38vw"
                   className="h-auto w-[38%] max-w-64"
+                  priority
                 />
               ) : (
                 <h1 className="bourbonbase text-4xl text-accent sm:text-6xl">
                   {product.title}
                 </h1>
               )}
-              <Image src={StarSea} alt="" className="h-auto w-[22%] max-w-40" priority />
+              <Image src={StarSea} alt="" className="h-auto w-[22%] max-w-40" sizes="(min-width: 728px) 160px, 22vw" />
             </div>
 
             <h1 className="sr-only">{product.title}</h1>

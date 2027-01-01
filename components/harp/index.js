@@ -13,6 +13,7 @@ export default function Harp() {
         alt=""
         role="presentation"
         priority
+        sizes="(max-width: 480px) 100vw, 448px"
       />
     </div>
   );

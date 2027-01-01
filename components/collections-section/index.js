@@ -34,9 +34,9 @@ export default function CollectionsSection() {
                   <Image
                     src={prod.menuImage}
                     alt={prod.menuImageAlt}
-                    layout="fill"
-                    objectFit="cover"
-                    className="rounded-lg"
+                    fill
+                    sizes="(min-width: 1024px) 360px, (min-width: 640px) 50vw, 100vw"
+                    className="rounded-lg object-cover"
                   />
                 </Link>
               </div>

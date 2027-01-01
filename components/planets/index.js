@@ -20,7 +20,7 @@ export default function Planets() {
           alt=""
           width={400}
           height={400}
-          priority
+          sizes="31vw"
         />
       </div>
 
@@ -31,6 +31,7 @@ export default function Planets() {
           width={400}
           height={400}
           priority
+          sizes="38vw"
         />
       </div>
 
@@ -40,7 +41,7 @@ export default function Planets() {
           alt=""
           width={400}
           height={400}
-          priority
+          sizes="31vw"
         />
       </div>
     </section>
