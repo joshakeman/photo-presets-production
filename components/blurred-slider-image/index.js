@@ -7,7 +7,7 @@ export default function BlurredSliderImage({ src, alt }) {
         src={src}
         alt={alt}
         fill
-        sizes="(min-width: 768px) 660px, 85vw"
+        sizes="(min-width: 768px) 600px, 85vw"
         className="object-cover"
         draggable={false}
       />

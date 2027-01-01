@@ -12,21 +12,21 @@ export default function ExamplePresets() {
         src={DupinExample}
         alt="Dupin Example"
         placeholder="blur"
-        sizes="(min-width: 1200px) 680px, (min-width: 768px) 60vw, 100vw"
+        sizes="(min-width: 1100px) 600px, (min-width: 768px) 55vw, 100vw"
       />
       <Image
         className="h-auto w-full"
         src={HaveshamExample}
         alt="Havesham Example"
         placeholder="blur"
-        sizes="(min-width: 1200px) 680px, (min-width: 768px) 60vw, 100vw"
+        sizes="(min-width: 1100px) 600px, (min-width: 768px) 55vw, 100vw"
       />
       <Image
         className="h-auto w-full"
         src={HighburyExample}
         alt="Highbury Example"
         placeholder="blur"
-        sizes="(min-width: 1200px) 680px, (min-width: 768px) 60vw, 100vw"
+        sizes="(min-width: 1100px) 600px, (min-width: 768px) 55vw, 100vw"
       />
     </div>
   );
